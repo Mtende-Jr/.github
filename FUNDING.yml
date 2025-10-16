@@ -1,0 +1,17 @@
+# .github/FUNDING.yml
+# This file tells the GitHub community how to support this project.
+# For formatting rules, see: https://docs.github.com/en/github/administering-a-repository/displaying-a-sponsor-button-in-your-repository
+
+github: [ @Mtende-Jr]          # Example: github: [wewas-cyber-samurai]
+patreon: patreon: cyber-samurai          # Example: patreon: cyber-samurai
+open_collective: wewas     # Example: open_collective: wewas
+ko_fi: your-kofi-username               # Example: ko_fi: wewas
+buy_me_a_coffee: your-buymeacoffee-name # Example: buy_me_a_coffee: saidi
+liberapay: your-liberapay-username      # Example: liberapay: wewas
+otechie: your-otechie-username
+tidelift: your-package-name
+community_bridge: your-project-name
+
+# You can include up to four custom URLs:
+custom:
+  - https://github.com/sponsors/Mtende-Jr
